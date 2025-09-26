@@ -239,6 +239,7 @@ body {
 
 /* ====== Estilos Tarjetas ====== */
 
+
 .card {
     float: left;
     width: 205px;
@@ -764,6 +765,7 @@ body {
 
 #footer img{
     margin-bottom: 15px;
+    width: 100%;
 }
 
 #footer #browsers img {

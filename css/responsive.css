@@ -1,0 +1,308 @@
+@media (max-width:1250px) {
+    .wrap {
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    #banner h1 {
+        font-size: 35px;
+        text-align: center;
+        margin: 0px auto;
+    }
+
+    .card {
+        width: 17%;
+        margin: 1.3%;
+    }
+
+    .card p {
+        display: block;
+        width: 90%;
+        margin: 0px auto;
+        text-align: center;
+    }
+
+    #cards {
+        padding-left: 2%;
+    }
+
+    #articles {
+        width: 65%;
+    }
+
+    #articles .article {
+        width: 95%;
+    }
+
+    #footer .wrap > div {
+        width: 24%;
+    }
+
+    #footer #browsers img {
+        width: 14%;
+    }
+
+    #footer h5{
+        font-size: 30px;
+    }
+    
+}
+
+@media (max-width:1080px) {
+    
+    .card .category {
+        font-size: 17px;
+    }
+
+    .card .description {
+        font-size: 14px;
+    }
+
+    #articles {
+        width: 61%;
+    }
+
+    footer #browsers img {
+        width: 13%;
+    }
+}
+
+@media (max-width: 970px) {
+    #articles {
+        width: 59%;
+    }
+    
+    #footer h5{
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 953px) {
+    
+    #banner h1 {
+        width: 100%;
+    }
+
+    #articles {
+        width: 65%;
+    }
+
+    #sidebar {
+        width:25%;
+    }
+    
+    #sidebar input[type="text"]{
+        width: 78%;
+    }
+
+    #login input[type="email"], 
+    #login input[type="password"] {
+        width: 85%;
+    }
+
+    #login #user, 
+    #login #password {
+        margin-left: 24px;
+    }
+
+    #login input[type="submit"], 
+    #login input[type="reset"]{
+        margin-bottom: 15px;
+    }
+
+    .sidebar-box {
+        min-height: 200px;
+        height: auto;
+        padding-bottom: 10px;
+    }
+
+    #login a {
+       margin-top: 10px;
+       margin-bottom: 10px;
+    }
+
+    #login input[type="reset"]{
+        display: none;
+    }
+
+
+    #footer .wrap > div {
+        margin: 4%;
+    }
+}
+
+
+@media (max-width: 850px) {
+
+    #sidebar h3 {
+        font-size: 22px;
+    }
+}
+
+
+@media (max-width: 799px) {
+
+    #banner h1 {
+        font-size: 30px;
+    }
+
+    .card {
+        height: auto;
+    }
+
+    .card .description {
+        display: none;
+    }
+
+    .card .category {
+        font-size: 15px;
+        margin-top: -20px;
+    }
+
+    #social .overlay {
+        font-size: 12px;
+    }
+
+}
+
+@media (max-width: 743px) {
+    #header {
+        width: 100%;
+        height: 120px;
+        padding-top: 10px;
+    }
+
+    #menu {
+        clear: both;
+        float: none;
+        margin: 0px auto;
+        width: 440px;
+
+    }
+
+    #logo {
+        float: none;
+        margin: 0px auto;
+    }
+
+     #social .overlay {
+        font-size: 10px;
+    }
+
+    #menu ul li {
+        font-size: 22px;
+    }
+
+}
+
+@media (max-width: 680px) {
+
+    #menu ul li {
+        font-size: 20px;
+    }
+
+    #sidebar ,
+    #articles {
+        float: none;
+        width: 100%;
+        margin: 0px auto;
+        margin-top: 10px;
+    }
+
+    #sidebar {
+        min-height: auto;
+    }
+
+    #sidebar h3:first-child {
+        margin-top: 22px;
+    }
+
+    #sidebar input[type="text"] {
+        width: 93%;
+    }
+
+    #login input[type="email"], 
+    #login input[type="password"] {
+        width: 94%;
+    }
+
+    #login a {
+        margin-left: 20px;
+    }
+
+    #footer {
+        height: auto;
+        padding-bottom: 60px;
+    }
+     #footer .wrap > div {
+        width: 100%;
+        height: auto;
+        margin: 0px auto;
+        margin-top: 25px;
+    }
+
+    #footer img {
+        width: 60%;
+    }
+
+    #footer h5 {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 475px) {
+
+    #logo {
+        float: left;
+    }
+
+    #header {
+        width: 100%;
+        height: 275px;
+    }
+
+    #menu {
+        width: auto;
+    }
+
+    #menu ul li{
+        width: 100%;
+        margin: 0px;
+        line-height: 50px;
+    }
+
+    menu ul li a:hover {
+        color: #37bcf9;
+        transform: scale(1, 1);
+    }
+
+    #banner h1 {
+        font-size: 25px;
+    }
+
+    #sidebar input[type="text"]{
+        width: 85%;
+    }
+
+    .card .icon {
+        font-size: 35px;
+    }
+
+    .card:hover .icon {
+        font-size: 35px;
+    }
+
+    .card .category {
+        font-size: 12px;
+    }
+
+    #articles .data {
+        float: none;
+        border-radius: 0px;
+    }
+
+    #articles article h4{
+        margin-top: 20px;
+    }
+
+}
