@@ -271,7 +271,7 @@
         line-height: 50px;
     }
 
-    menu ul li a:hover {
+    #menu ul li a:hover {
         color: #37bcf9;
         transform: scale(1, 1);
     }
